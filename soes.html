@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SOES Letterhead Templates</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f0f0;
+    padding: 20px;
+}
+.template-selector {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.template-selector h1 {
+    color: #1a5fb4;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+.template-selector p {
+    color: #666;
+    margin-bottom: 15px;
+}
+.btn-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.btn {
+    padding: 10px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+.btn-primary { background: #1a5fb4; color: white; }
+.btn-primary:hover { background: #154a8c; }
+.btn-secondary { background: #e0e0e0; color: #333; }
+.btn-secondary:hover { background: #d0d0d0; }
+
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto 40px;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    position: relative;
+    overflow: hidden;
+    display: none;
+}
+.page.active { display: block; }
+
+/* ===== DESIGN 1: CLASSIC (Similar to Original) ===== */
+.design1 .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 30px 10px;
+    gap: 20px;
+    border-bottom: 3px solid #1a5fb4;
+}
+.design1 .header-text {
+    text-align: center;
+}
+.design1 .header-text .nepali {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1a5fb4;
+    letter-spacing: 1px;
+}
+.design1 .header-text .english {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+.design1 .header-text .uni {
+    font-size: 13px;
+    color: #555;
+    margin-top: 2px;
+    letter-spacing: 1px;
+}
+.design1 .header-text .school {
+    font-size: 12px;
+    color: #777;
+    margin-top: 2px;
+}
+.design1 .sub-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 30px;
+    font-size: 12px;
+    color: #1a5fb4;
+    border-bottom: 1px solid #1a5fb4;
+}
+.design1 .main-body {
+    display: flex;
+    min-height: 680px;
+}
+.design1 .sidebar {
+    width: 220px;
+    border-right: 2px solid #1a5fb4;
+    padding: 20px 15px;
+    background: #fafbfc;
+}
+.design1 .sidebar h3 {
+    font-size: 11px;
+    color: #1a5fb4;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+    border-bottom: 1px solid #1a5fb4;
+    padding-bottom: 2px;
+}
+.design1 .sidebar .member {
+    font-size: 11px;
+    color: #333;
+    margin-bottom: 3px;
+    line-height: 1.4;
+}
+.design1 .sidebar .members-list {
+    margin-top: 8px;
+}
+.design1 .sidebar .members-list .member {
+    font-size: 10px;
+    color: #444;
+}
+.design1 .content-area {
+    flex: 1;
+    padding: 25px 35px;
+    position: relative;
+}
+.design1 .meta-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+.design1 .meta-info .label {
+    color: #1a5fb4;
+    font-weight: 600;
+}
+.design1 .meta-info .blank {
+    display: inline-block;
+    min-width: 100px;
+    border-bottom: 1px solid #333;
+    margin-left: 5px;
+}
+.design1 .subject {
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+.design1 .letter-body {
+    min-height: 350px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #333;
+    border: 1px dashed #ccc;
+    padding: 20px;
+    background: #fefefe;
+}
+.design1 .letter-body .placeholder {
+    color: #bbb;
+    font-style: italic;
+}
+.design1 .details-section {
+    margin-top: 30px;
+    font-size: 13px;
+}
+.design1 .details-section .detail-row {
+    margin-bottom: 8px;
+}
+.design1 .details-section .detail-label {
+    font-weight: 600;
+    color: #333;
+}
+.design1 .signatures {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    padding: 0 40px;
+    
+}
+.design1 .signature-block {
+    text-align: center;
+}
+.design1 .signature-line {
+    width: 150px;
+    border-bottom: 1px solid #333;
+    margin-bottom: 8px;
+    height: 40px;
+}
+.design1 .signature-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+}
+.design1 .signature-post {
+    font-size: 11px;
+    color: #666;
+}
+.design1 .stamp-area {
+    position: absolute;
+    bottom: 120px;
+    right: 50px;
+    width: 80px;
+    height: 80px;
+    border: 2px dashed #ccc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    font-size: 10px;
+    transform: rotate(-15deg);
+}
+.design1 .footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-top: 3px solid #1a5fb4;
+    padding: 12px 30px;
+    text-align: center;
+    font-size: 11px;
+    color: #555;
+    background: #fafbfc;
+}
+
+@media print {
+    body { background: white; padding: 0; }
+    .template-selector { display: none; }
+    .page {
+        box-shadow: none;
+        margin: 0;
+        page-break-after: always;
+    }
+}
+</style>
+<base target="_blank">
+</head>
+<body>
+<!-- ==================== DESIGN 1: CLASSIC ==================== -->
+<div class="page design1 active" id="design1">
+    <div class="header-top">
+        <div class="header-text">
+            <div class="nepali">इन्जिनियरिङ विद्यार्थी समाज</div>
+            <div class="english">Society of Engineering Students</div>
+            <div class="uni">FAR WESTERN UNIVERSITY</div>
+            <div class="school">School of Engineering, Mahendranagar, Kanchanpur</div>
+        </div>
+    </div>
+    <div class="sub-header">
+        <span>दर्ता नं. : <span style="display:inline-block;min-width:60px;border-bottom:1px solid #1a5fb4;">&nbsp;</span></span>
+        <span>मिति : <span style="display:inline-block;min-width:100px;border-bottom:1px solid #1a5fb4;">&nbsp;</span></span>
+    </div>
+    <div class="main-body">
+        <div class="sidebar">
+            <h3>President</h3>
+            <div class="member">Lokesh Joshi</div>
+
+            <h3 style="margin-top:10px;">Vice President</h3>
+            <div class="member">Dilip Raj Joshi</div>
+            <div class="member">Pawan Dhami</div>
+
+            <h3 style="margin-top:10px;">General Secretary</h3>
+            <div class="member">Ram B. Kuwar</div>
+
+            <h3 style="margin-top:10px;">Secretary</h3>
+            <div class="member">Gomati Budha</div>
+
+            <h3 style="margin-top:10px;">Treasurer</h3>
+            <div class="member">Pramod Bhatt</div>
+
+            <div class="members-list">
+                <h3 style="margin-top:10px;">Members</h3>
+                <div class="member">Akendra Upadhyay</div>
+                <div class="member">Chandra Dev Bhatt</div>
+                <div class="member">Gobind Pandey</div>
+                <div class="member">Manoj Kunwar</div>
+                <div class="member">Aaryan Bhatt</div>
+                <div class="member">Bikash Badu</div>
+                <div class="member">Gresh Awasthi</div>
+                <div class="member">Upendra Thapa</div>
+                <div class="member">Bhuwan Thakur Hajam</div>
+                <div class="member">Dibya Prakash Pant</div>
+                <div class="member">Narendra Singh Dhami</div>
+                <div class="member">Radhika Kumal</div>
+                <div class="member">Sandesh Bhatt</div>
+                <div class="member">Sandip Bhatt</div>
+                <div class="member">Shailes Kumar Kathariya</div>
+                <div class="member">Tekendra Bhandari</div>
+                <div class="member">Diksha Awasthi</div>
+                <div class="member">Krishna Pd Devkota</div>
+                <div class="member">Nilam Bhatt</div>
+                <div class="member">Nitesh Upadhyay</div>
+                <div class="member">Santosh Bhat</div>
+                <div class="member">Saroj Bhatt</div>
+            </div>
+        </div>
+        <div class="content-area">
+            <div class="meta-info">
+                <div><span class="label">विषय :</span> <span class="blank">&nbsp;</span></div>
+            </div>
+            <div class="signatures">
+                <div class="signature-block">
+                    <div class="signature-name">........................</div>
+                    <div class="signature-post">महासचिव</div>
+                </div>
+                <div class="signature-block">
+                    <div class="signature-name">........................</div>
+                    <div class="signature-post">अध्यक्ष</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <strong>SOES</strong> | 📧 Email: societyofengineeringstudent@gmail.com | 🌐 Website: www.fwusoes.com | 📞 Ph: +977 986-8534261   </div>
+</div>
+
+</body>
+</html>
