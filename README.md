@@ -11,7 +11,7 @@ npm run build      # production build (what Vercel runs)
 npm run typecheck
 ```
 
-Requires Node.js 20.9 or newer.
+Requires Node.js 22.
 
 ## Folder structure
 
